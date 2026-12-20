@@ -1,41 +1,41 @@
-# ⚡ PC Optimizer — Windows RAM ve DNS Temizleme Aracı
+# ⚡ PC Optimizer — Windows RAM and DNS Cleanup Tool
 
-**PC Optimizer**, Windows bilgisayarlarda biriken gereksiz bellek (RAM) yükünü hafifletmek ve internet bağlantı gecikmelerini azaltmak için DNS önbelleğini temizleyen, açık kaynaklı ve hafif bir sistem optimizasyon aracıdır.
+**PC Optimizer** is a lightweight, open-source system optimization tool for Windows computers. It helps reduce unnecessary memory (RAM) usage and clears the DNS cache to help reduce internet connection latency.
 
-Hem doğrudan kurup kullanmak isteyen son kullanıcılar için **hazır kurulum sihirbazı (`.exe`)**, hem de kodu inceleyip geliştirmek isteyenler için **Python kaynak kodları (`.py`)** tek pakette sunulmuştur.
-
----
-
-## ✨ Öne Çıkan Özellikler
-
-* **🧹 RAM Optimizasyonu:** Arka planda gereksiz yere tutulan bellek alanlarını temizleyerek sistem tepkiselliğini artırır.
-* **🌐 DNS Önbellek Temizliği:** Windows DNS çözümleyici önbelleğini sıfırlayarak bağlantı sorunlarını ve sayfa yükleme gecikmelerini gidermeye yardımcı olur.
-* **🧙‍♂️ Özel Kurulum Sihirbazı:** `kurulum_sihirbazi.exe` ile hiçbir Python kurulumuna ihtiyaç duymadan programı sisteminize kolayca kurabilirsiniz.
-* **🔍 Tam Şeffaflık:** Tüm işlemlerin kaynak kodu (`optimizer.py` ve `kurulum_sihirbazi.py`) açık olarak paylaşılmıştır; arka planda ne çalıştığını satır satır görebilirsiniz.
+The package includes both a **ready-to-use setup wizard (`.exe`)** for users who want to install and run the tool directly, and the **Python source files (`.py`)** for anyone who wants to inspect or improve the code.
 
 ---
 
-## 📂 Proje Yapısı
+## ✨ Key Features
+
+* **🧹 RAM Optimization:** Clears memory held unnecessarily in the background to improve system responsiveness.
+* **🌐 DNS Cache Cleanup:** Resets the Windows DNS resolver cache to help resolve connection issues and page-loading delays.
+* **🧙‍♂️ Custom Setup Wizard:** Install the program easily with `kurulum_sihirbazi.exe`, without requiring a Python installation.
+* **🔍 Full Transparency:** The source code for all operations (`optimizer.py` and `kurulum_sihirbazi.py`) is openly available, so you can inspect exactly what runs in the background.
+
+---
+
+## 📂 Project Structure
 
 ```text
 PC-optimizer/
-├── kurulum_sihirbazi.exe   # Windows için hazır kurulum dosyası
-├── kurulum_sihirbazi.py    # Kurulum sihirbazının Python kaynak kodu
-├── optimizer.py            # Ana RAM ve DNS optimizasyon uygulaması
-└── LICENSE                 # GNU GPL-3.0 Lisans dosyası
+├── kurulum_sihirbazi.exe   # Ready-to-use Windows installer
+├── kurulum_sihirbazi.py    # Python source code for the setup wizard
+├── optimizer.py            # Main RAM and DNS optimization application
+└── LICENSE                 # GNU GPL-3.0 license file
 ```
 
 ---
 
-## 🚀 Kurulum ve Kullanım
+## 🚀 Installation and Usage
 
-### Yöntem 1: Hazır Kurulum Sihirbazı ile (Önerilen)
-1. Repodaki `kurulum_sihirbazi.exe` dosyasını indirin.
-2. Dosyayı çalıştırın (RAM ve DNS temizleme işlemleri sistem yetkisi gerektirdiği için **Yönetici olarak çalıştırmanız** önerilir).
-3. Kurulum adımlarını takip ederek uygulamayı başlatın.
+### Method 1: Using the Setup Wizard (Recommended)
+1. Download `kurulum_sihirbazi.exe` from the repository.
+2. Run the file (running it **as Administrator** is recommended, as RAM and DNS cleanup operations require system privileges).
+3. Follow the setup steps to install and launch the application.
 
-### Yöntem 2: Python Kaynak Kodundan Çalıştırma
-Bilgisayarınızda Python 3 yüklüyse doğrudan kaynak kod üzerinden de çalıştırabilirsiniz:
+### Method 2: Running from Python Source
+If Python 3 is installed on your computer, you can run the source code directly:
 
 ```bash
 git clone https://github.com/kozmonot20/PC-optimizer.git
@@ -45,13 +45,13 @@ python optimizer.py
 
 ---
 
-## 🛡️ Güvenlik ve Antivirüs Notu
+## 🛡️ Security and Antivirus Note
 
-* Python ile derlenen `.exe` dosyaları dijital imza sertifikası taşımadığı için **Windows Defender / SmartScreen** bazen *"Bilinmeyen yayımcı"* uyarısı gösterebilir.
-* Bu uyarı tamamen normaldir. Dilerseniz `.exe` dosyasını kullanmak yerine `optimizer.py` ve `kurulum_sihirbazi.py` dosyalarını inceleyip doğrudan Python ile çalıştırabilirsiniz.
+* Since `.exe` files compiled with Python do not carry a digital signature certificate, **Windows Defender / SmartScreen** may sometimes display an *"Unknown publisher"* warning.
+* This warning is normal. If you prefer not to use the `.exe` file, you can inspect `optimizer.py` and `kurulum_sihirbazi.py` and run them directly with Python.
 
 ---
 
-## 📄 Lisans
+## 📄 License
 
-Bu proje **GNU General Public License v3.0 (GPL-3.0)** ile lisanslanmıştır. Kodları inceleyebilir, geliştirebilir ve açık kaynak kalmak şartıyla paylaşabilirsiniz.
+This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)**. You may inspect and improve the code and redistribute it, provided it remains open source.
