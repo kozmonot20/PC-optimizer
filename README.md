@@ -38,7 +38,7 @@ PC-optimizer/
 Bilgisayarınızda Python 3 yüklüyse doğrudan kaynak kod üzerinden de çalıştırabilirsiniz:
 
 ```bash
-git clone https://github.com
+git clone https://github.com/kozmonot20/PC-optimizer.git
 cd PC-optimizer
 python optimizer.py
 ```
